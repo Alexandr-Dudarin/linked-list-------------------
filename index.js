@@ -7,8 +7,8 @@ class Node {
 
 class LinkedList {
   constructor() {
-    this.head = null; // Голова списка (первый узел)
-    this.size = 0;    // Размер списка
+    this.head = null; 
+    this.size = 0;    
   }
 
   // Метод для добавления элемента в конец списка
@@ -136,11 +136,14 @@ linkedList.add(1);
 linkedList.add(2);
 linkedList.add(3);
 console.log (linkedList);
+linkedList.print();
 linkedList.addAt(2,100000);
 console.log (linkedList);
+linkedList.print();
 linkedList.removeAt(6);
 console.log (linkedList);
 linkedList.print();
 linkedList.remove(1);
 console.log (linkedList);
 linkedList.print();
+console.log (linkedList.indexOf(5005));
